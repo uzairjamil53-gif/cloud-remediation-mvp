@@ -57,3 +57,29 @@ remediation/audit/
 
 # Generated live proposals and verification records
 remediation/proposals/*.json
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python development caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local AWS credentials and configuration
+.aws/
+
+# Local Claude configuration
+.claude/
+.claude.json
+.claude.local.json
+
+# Local MCP configuration pending security review
+.mcp.json
+
+# Local development documentation
+Cloud Remediation Platform*.docx
+Project_StatusDates
